@@ -58,3 +58,9 @@ Non Electronic:
 
 # Future Direction
 
+* Add a visual component (LCD screen) and sound component (speaker) to robot to add more variety to types of interactions with cat
+* Implement control through webpage so cat owner can control robot from outside of the cat’s vicinity/home
+** Use pi instead of mbed
+** Add camera to get robot POV streamed to webpage
+
+
