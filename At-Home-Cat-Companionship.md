@@ -56,6 +56,13 @@ Non Electronic:
 
 # Source Code 
 
+Libraries Used:
+* #include "mbed.h"
+* #include "rtos.h"
+* #include "Servo.h"
+* #include "ultrasonic.h"
+* #include "Motor.h"
+
 # Future Direction
 
 * Add a visual component (LCD screen) and sound component (speaker) to robot to add more variety to types of interactions with cat
