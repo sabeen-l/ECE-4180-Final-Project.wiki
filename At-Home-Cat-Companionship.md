@@ -25,15 +25,30 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 
 # Parts List
 
+Electronic: 
+
 * Mbed LPC1768
 * Battery Power Supply
-* 2 Servos
+* Micro Servo
+* Continuous Rotation Servo
 * 2 motors
 * Bluetooth Module 
 * Bluefruit Connect Controller App
 * A phone that can download the required app
+* Push button 
+* Resistor: 1000 ohm
 * Lots of wires
-* Some resistors
+
+Non Electronic:
+
+* Laser Cut Chassis 
+* 3D Printed Food Dispenser 
+* Laser Cut Dispenser Frame 
+* Laser Cut toy wand frame 
+* 3D Printed Gear
+* 2 Robot Wheels 
+* Wooden Dowel 
+* String 
 
 # Schematic and Connection Guide
 
