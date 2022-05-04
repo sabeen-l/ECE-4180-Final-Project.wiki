@@ -4,14 +4,14 @@ Georgia Institute of Technology
 
 <Insert presentation and demo here> 
 
-# Table of Contents
+# Table of Contents (add hyperlinks, video)
 - Project Idea
 - Parts List
 - Schematic and Connection Guide
 - Source Code
 - Future Direction
 
-# Project Idea
+# Project Idea (add more details, motivation)
 
 With many people returning to in-person work from remote work, your pets have been familiar with your everyday presence. We're creating an automated robot friend that can play with your pet cat and keep them entertained and simulated when no one's home. 
 
@@ -25,7 +25,7 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 
 <Insert an overall diagram of the system>
 
-# Parts List
+# Parts List (add links, pictures)
 
 Electronic: 
 
@@ -52,9 +52,9 @@ Non Electronic:
 * Wooden Dowel 
 * String 
 
-# Schematic and Connection Guide
+# Schematic and Connection Guide 
 
-# Source Code 
+# Source Code (add library links) 
 
 Libraries Used:
 * #include "mbed.h"
@@ -63,7 +63,7 @@ Libraries Used:
 * #include "ultrasonic.h"
 * #include "Motor.h"
 
-# Future Direction
+# Future Direction (more details)
 
 * Add a visual component (LCD screen) and sound component (speaker) to robot to add more variety to types of interactions with cat
 * Implement control through webpage so cat owner can control robot from outside of the cat’s vicinity/home
