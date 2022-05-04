@@ -63,6 +63,19 @@ Libraries Used:
 * #include "ultrasonic.h"
 * #include "Motor.h"
 
+The following code controls the robot's main input and output features. The code uses a bluetooth module as user input and an ultrasonic sensor to make decisions based on environmental input. 
+
+It's main features include: 
+
+* Motor control to allow the robot to move 
+* A feather toy that is controlled by a servo 
+* A food dispenser controlled by a continuous servo 
+
+The code has been designed so the robot has two main modes:
+
+* Bluetooth controlled manual mode: This allows the user to use buttons in the following user interface to do the 
+* Autonomous "Hands Off" Mode: 
+
 The complete source code can be found at this link: https://github.com/sabeen-l/ECE-4180-Final-Project/blob/main/main.cpp
 
 
