@@ -63,4 +63,4 @@ Non Electronic:
 ** Use pi instead of mbed
 ** Add camera to get robot POV streamed to webpage
 
-![Camera] (https://cdn.sparkfun.com//assets/parts/1/2/2/2/7/14272-Action-01.jpg)
+![Camera](https://cdn.sparkfun.com//assets/parts/1/2/2/2/7/14272-Action-01.jpg)
