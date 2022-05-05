@@ -36,20 +36,24 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 Electronic: 
 
 * Mbed LPC1768
-* Battery Power Supply
-* Micro Servo
-* Continuous Rotation Servo
-* 2 motors
-* Bluetooth Module 
-* Bluefruit Connect Controller App
-* A phone that can download the required app
+* Battery Power Supply (6V)
+* 9g Micro Servo
+* 9g Continuous Rotation Servo
+* 2 Small Geared DC Motors
+* Dual H Bridge 
+* Bluetooth Module (Adafruit BLE)
+* Ultrasonic Sensor
 * Push button 
 * Resistor: 1000 ohm
 * Lots of wires
 
+![Block Diagram](https://cdn.discordapp.com/attachments/847123686753435722/971594960379981824/Screenshot_2022-05-04_at_10.10.04_PM.png)
+
 Non Electronic:
 
 * Laser Cut Chassis 
+* Bluefruit Connect Controller App
+* A phone that can download the required app
 * 3D Printed Food Dispenser 
 * Laser Cut Dispenser Frame 
 * Laser Cut toy wand frame 
