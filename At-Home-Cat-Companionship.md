@@ -36,7 +36,7 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 
 # Parts List 
 
-Electronic: 
+**Electronic: **
 
 * Mbed LPC1768: https://www.sparkfun.com/products/9564
 * Battery Power Supply (6V): https://www.sparkfun.com/products/9835
@@ -52,7 +52,7 @@ Electronic:
 
 ![Parts](https://cdn.discordapp.com/attachments/847123686753435722/971594960379981824/Screenshot_2022-05-04_at_10.10.04_PM.png)
 
-Non Electronic:
+**Non Electronic:**
 
 * Laser Cut Chassis 
 * Bluefruit Connect Controller App
@@ -107,11 +107,13 @@ We are using 2 external power supplies: 5V and 6V.
 |      |          |          |             |            | BO2       |         | -       |
 
 # Source Code 
-External mbed Libraries Used:
+**External mbed Libraries Used:**
 * rtos: https://os.mbed.com/handbook/RTOS
 * Servo: https://os.mbed.com/cookbook/Servo
 * ultrasonic: https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/
 * Motor: https://os.mbed.com/cookbook/Motor
+
+**Code Breakdown: **
 
 The following code controls the robot's main input and output features. The code uses a bluetooth module as user input and an ultrasonic sensor to make decisions based on environmental input. 
 
@@ -136,7 +138,8 @@ Bluetooth Robot Controls:
 
 The autonomous mode has randomised feather toy play, periodic food dispensing and obstacle detection while moving through the ultrasonic sensor. 
 
-The complete source code can be found at this link: 
+**The complete source code can be found at this link: **
+
 https://github.com/sabeen-l/ECE-4180-Final-Project/blob/main/main.cpp
 
 # Future Direction 
