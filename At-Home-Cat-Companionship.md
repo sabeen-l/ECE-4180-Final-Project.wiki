@@ -18,9 +18,13 @@ Demo Link: https://youtu.be/XVPXrL4aZKw
 
 # Project Idea
 
+**Motivation:** 
+
 With many people returning to in-person work from remote work, your pets have been familiar with your everyday presence. We're creating an automated robot friend that can play with your pet cat and keep them entertained and simulated when no one's home. 
 
 ![mousie](https://cdn.discordapp.com/attachments/406633792426475533/971600332545220708/unknown.png)
+
+**Concept:** 
 
 This is a smart cat entertainment system that has both manual and automated control. The automated control will be utilized in interacting with the cat when you're not at home. But when you are at home, you also have the option to interact with your cat through manual mode. 
 
