@@ -100,11 +100,9 @@ The complete source code can be found at this link:
 https://github.com/sabeen-l/ECE-4180-Final-Project/blob/main/main.cpp
 
 # Future Direction 
-(more details)
 
-* Add a visual component (LCD screen) and sound component (speaker) to robot to add more variety to types of interactions with cat
-* Implement control through webpage so cat owner can control robot from outside of the cat’s vicinity/home
-** Use pi instead of mbed
-** Add camera to get robot POV streamed to webpage
+In the future additional visual and audio interactions could be added by using a LCD screen and speaker. This would add more variety to types of interactions with cat. 
+
+Currently the robot has a bluetooth mode for short range manual control and an autonomous mode; however, it does not allow the owner to use the robot when away from home. Remote control could be implemented through a webpage so cat owner can control robot from outside of the cat’s vicinity/home. This can be done using a raspberry pi instead of the mbed. Additionally a raspberry pi camera could be used to stream the cat's reactions to remote interactions for the owner to see. 
 
 ![Camera](https://cdn.sparkfun.com//assets/parts/1/2/2/2/7/14272-Action-01.jpg)
