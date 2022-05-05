@@ -4,6 +4,11 @@ Georgia Institute of Technology
 
 <Insert presentation and demo here> 
 
+Presentation Link: https://docs.google.com/presentation/d/1NjsXEEOK6tYuOkO_2a3f0t3M48er2-A5fk7fUJAAz8Y/edit?usp=sharing
+
+Demo Link: https://youtu.be/XVPXrL4aZKw
+
+
 # Table of Contents (add hyperlinks, video)
 - Project Idea
 - Parts List
