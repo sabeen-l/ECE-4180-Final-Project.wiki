@@ -47,7 +47,7 @@ Electronic:
 * Resistor: 1000 ohm
 * Lots of wires
 
-![Block Diagram](https://cdn.discordapp.com/attachments/847123686753435722/971594960379981824/Screenshot_2022-05-04_at_10.10.04_PM.png)
+![Parts](https://cdn.discordapp.com/attachments/847123686753435722/971594960379981824/Screenshot_2022-05-04_at_10.10.04_PM.png)
 
 Non Electronic:
 
@@ -61,6 +61,8 @@ Non Electronic:
 * 2 Robot Wheels 
 * Wooden Dowel 
 * String 
+
+![Parts2](https://cdn.discordapp.com/attachments/847123686753435722/971596040551665734/Screenshot_2022-05-04_at_10.15.30_PM.png)
 
 # Schematic and Connection Guide 
 
