@@ -12,8 +12,8 @@ Demo Link: https://youtu.be/XVPXrL4aZKw
 # Table of Contents
 - [Project Idea](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#project-idea)
 - [Parts List](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#parts-list)
-- [Schematic and Connection Guide](https://github.com/hillaryfraley/jobbriefings#work-practice)
-- [Source Code](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#schematic-and-connection-guide)
+- [Schematic and Connection Guide](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#schematic-and-connection-guide)
+- [Source Code](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#source-code)
 - [Future Direction](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#future-direction)
 
 # Project Idea
