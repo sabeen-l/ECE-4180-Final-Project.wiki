@@ -35,7 +35,7 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 Electronic: 
 
 * Mbed LPC1768: https://www.sparkfun.com/products/9564
-* Battery Power Supply (6V)
+* Battery Power Supply (6V): https://www.sparkfun.com/products/9835
 * 9g Micro Servo: https://www.adafruit.com/product/169
 * 9g Continuous Rotation Servo: https://www.adafruit.com/product/2442
 * 2 Small Geared DC Motors: https://www.sparkfun.com/products/13302
