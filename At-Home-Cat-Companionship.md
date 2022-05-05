@@ -9,14 +9,15 @@ Presentation Link: https://docs.google.com/presentation/d/1NjsXEEOK6tYuOkO_2a3f0
 Demo Link: https://youtu.be/XVPXrL4aZKw
 
 
-# Table of Contents (add hyperlinks, video)
-- Project Idea
-- Parts List
-- Schematic and Connection Guide
-- Source Code
-- Future Direction
+# Table of Contents
+- [Project Idea](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#project-idea)
+- [Parts List](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#parts-list)
+- [Schematic and Connection Guide](https://github.com/hillaryfraley/jobbriefings#work-practice)
+- [Source Code](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#schematic-and-connection-guide)
+- [Future Direction](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#future-direction)
 
-# Project Idea (add more details, motivation)
+# Project Idea
+(add more details, motivation)
 
 With many people returning to in-person work from remote work, your pets have been familiar with your everyday presence. We're creating an automated robot friend that can play with your pet cat and keep them entertained and simulated when no one's home. 
 
@@ -30,7 +31,8 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 
 <Insert an overall diagram of the system>
 
-# Parts List (add links, pictures)
+# Parts List 
+(add links, pictures)
 
 Electronic: 
 
@@ -59,7 +61,8 @@ Non Electronic:
 
 # Schematic and Connection Guide 
 
-# Source Code (add library links) 
+# Source Code 
+(add library links) 
 
 Libraries Used:
 * #include "mbed.h"
@@ -104,7 +107,8 @@ Bluetooth Robot Controls:
 
 ![Bluetooth Visual Control](https://cdn.discordapp.com/attachments/406633792426475533/971563218273185902/unknown.png)
 
-# Future Direction (more details)
+# Future Direction 
+(more details)
 
 * Add a visual component (LCD screen) and sound component (speaker) to robot to add more variety to types of interactions with cat
 * Implement control through webpage so cat owner can control robot from outside of the cat’s vicinity/home
