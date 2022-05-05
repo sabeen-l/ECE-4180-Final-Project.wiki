@@ -113,7 +113,7 @@ We are using 2 external power supplies: 5V and 6V.
 * ultrasonic: https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/
 * Motor: https://os.mbed.com/cookbook/Motor
 
-**Code Breakdown: **
+**Code Breakdown:**
 
 The following code controls the robot's main input and output features. The code uses a bluetooth module as user input and an ultrasonic sensor to make decisions based on environmental input. 
 
