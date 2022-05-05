@@ -1,6 +1,7 @@
 Team Members: Abhipsa Ujwal, Emily Tan, Lazuardi Rinaldi, Sabeen Liaquat 
 
 Georgia Institute of Technology
+
 ECE4180 Final Project 
 
 Presentation Link: https://docs.google.com/presentation/d/1NjsXEEOK6tYuOkO_2a3f0t3M48er2-A5fk7fUJAAz8Y/edit?usp=sharing
