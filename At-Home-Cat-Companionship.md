@@ -67,6 +67,9 @@ Due to the specific functionalities of the robot, custom mechanical parts needed
 # Schematic and Connection Guide 
 
 ![Wiring](https://cdn.discordapp.com/attachments/942215877074509874/971607337523625994/Screenshot_2022-05-04_at_10.59.31_PM.png)
+We are using 2 external power supplies: 5V and 6V. 
+
+
 
 # Source Code 
 External mbed Libraries Used:
