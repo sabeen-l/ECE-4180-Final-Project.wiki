@@ -10,11 +10,21 @@ Demo Link: https://youtu.be/XVPXrL4aZKw
 
 
 # Table of Contents
-- [Project Idea](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#project-idea)
-- [Parts List](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#parts-list)
-- [Schematic and Connection Guide](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#schematic-and-connection-guide)
-- [Source Code](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#source-code)
-- [Future Direction](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#future-direction)
+* [Project Idea](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#project-idea)
+    * Motivation 
+    * Concept
+* [Parts List](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#parts-list)
+    * Electronic
+    * Non Electronic
+* [Schematic and Connection Guide](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#schematic-and-connection-guide)
+    * Wiring
+    * Ultrasonic and Bluetooth
+    * Motors and Servos
+* [Source Code](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#source-code)
+    * External mbed Libraries Used
+    * Code Breakdown 
+    * Complete Code
+* [Future Direction](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#future-direction)
 
 # Project Idea
 
@@ -70,10 +80,12 @@ Due to the specific functionalities of the robot, custom mechanical parts needed
 
 # Schematic and Connection Guide 
 
+**Wiring**
+
 ![Wiring](https://cdn.discordapp.com/attachments/942215877074509874/971607337523625994/Screenshot_2022-05-04_at_10.59.31_PM.png)
 We are using 2 external power supplies: 5V and 6V. 
 
-**Sonar and Bluetooth**
+**Ultrasonic and Bluetooth**
 
 | Mbed | 5V Power | 6V Power | Ultrasonic Sensor | Bluetooth Module |
 |------|----------|----------|-------------------|------------------|
@@ -138,7 +150,7 @@ Bluetooth Robot Controls:
 
 The autonomous mode has randomised feather toy play, periodic food dispensing and obstacle detection while moving through the ultrasonic sensor. 
 
-**The complete source code can be found at this link: **
+**The complete source code can be found at this link:**
 
 https://github.com/sabeen-l/ECE-4180-Final-Project/blob/main/main.cpp
 
