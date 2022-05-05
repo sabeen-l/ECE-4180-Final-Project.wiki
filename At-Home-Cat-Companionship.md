@@ -82,6 +82,8 @@ We are using 2 external power supplies: 5V and 6V.
 |      | GND      |          |                   | CTS, GND         |
 |      | 5V (+)   |          |                   | Vin              |
 
+**Motors and Servos**
+
 # Source Code 
 External mbed Libraries Used:
 * rtos: https://os.mbed.com/handbook/RTOS
