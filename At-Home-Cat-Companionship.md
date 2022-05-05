@@ -17,17 +17,16 @@ Demo Link: https://youtu.be/XVPXrL4aZKw
 - [Future Direction](https://github.com/sabeen-l/ECE-4180-Final-Project/wiki/At-Home-Cat-Companionship#future-direction)
 
 # Project Idea
-(add more details, motivation)
 
 With many people returning to in-person work from remote work, your pets have been familiar with your everyday presence. We're creating an automated robot friend that can play with your pet cat and keep them entertained and simulated when no one's home. 
-
-![Block Diagram](https://cdn.discordapp.com/attachments/942215877074509874/971388894983635044/Screenshot_2022-05-04_at_8.32.29_AM.png)
 
 ![Henry](https://cdn.discordapp.com/attachments/855668637305143306/970170613966721085/IMG_9252.jpg)
 
 This is a smart cat entertainment system that has both manual and automated control. The automated control will be utilized in interacting with the cat when you're not at home. But when you are at home, you also have the option to interact with your cat through manual mode. 
 
-It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We custom created the chassis of our device through our own design and laser cutting. 
+It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We custom created the chassis of our device through our own design and laser cutting. We also fabricated all mechanical modules that would be added to the robot via 3D printing and laser cutting. 
+
+![Block Diagram](https://cdn.discordapp.com/attachments/942215877074509874/971388894983635044/Screenshot_2022-05-04_at_8.32.29_AM.png)
 
 <Insert an overall diagram of the system>
 
