@@ -83,14 +83,25 @@ The code has been designed so the robot has two main modes:
 
 The complete source code can be found at this link: https://github.com/sabeen-l/ECE-4180-Final-Project/blob/main/main.cpp
 
-Bluetooth Robot Movement Controls:
-Through the up, down, left, right arrows
-Feather toy control
-Through the [1] and [2] buttons
-Food dispenser control
-Through the [3] button
-Activating Autonomous Control
-Through the [4] button
+Bluetooth Robot Controls:
+
+- Robot Movement Control 
+
+-- Through the up, down, left, right arrows
+
+- Feather toy control
+
+-- Through the [1] and [2] buttons
+
+- Food dispenser control
+
+ -- Through the [3] button
+
+- Activating Autonomous Control
+
+ -- Through the [4] button
+
+
 ![Bluetooth Visual Control](https://cdn.discordapp.com/attachments/406633792426475533/971563218273185902/unknown.png)
 
 # Future Direction (more details)
