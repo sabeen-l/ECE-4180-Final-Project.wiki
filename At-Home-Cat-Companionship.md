@@ -36,7 +36,7 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 
 # Parts List 
 
-**Electronic: **
+**Electronic:**
 
 * Mbed LPC1768: https://www.sparkfun.com/products/9564
 * Battery Power Supply (6V): https://www.sparkfun.com/products/9835
