@@ -84,6 +84,24 @@ We are using 2 external power supplies: 5V and 6V.
 
 **Motors and Servos**
 
+| Mbed | 5V Power | 6V Power | Micro Servo | Cont Servo | H Bridge  | Motor 1 | Motor 2 |
+|------|----------|----------|-------------|------------|-----------|---------|---------|
+|      |          | GND      | -           | -          | GND       |         |         |
+|      | 5V (+)   |          |             |            | VCC, STBY |         |         |
+|      |          | 6V (+)   | +           | +          | VM        |         |         |
+| p21  |          |          | s           |            |           |         |         |
+| p22  |          |          |             | s          |           |         |         |
+| p17  |          |          |             |            | AIN1      |         |         |
+| p18  |          |          |             |            | AIN2      |         |         |
+| p25  |          |          |             |            | PWMA      |         |         |
+| p15  |          |          |             |            | BIN2      |         |         |
+| p16  |          |          |             |            | BIN1      |         |         |
+| p24  |          |          |             |            | PWMB      |         |         |
+|      |          |          |             |            | AO1       | +       |         |
+|      |          |          |             |            | AO2       | -       |         |
+|      |          |          |             |            | BO1       |         | +       |
+|      |          |          |             |            | BO2       |         | -       |
+
 # Source Code 
 External mbed Libraries Used:
 * rtos: https://os.mbed.com/handbook/RTOS
