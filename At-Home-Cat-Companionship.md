@@ -63,6 +63,7 @@ Non Electronic:
 * String 
 
 ![Parts2](https://cdn.discordapp.com/attachments/847123686753435722/971596040551665734/Screenshot_2022-05-04_at_10.15.30_PM.png)
+Due to the specific functionalities of the robot, custom mechanical parts needed to be fabricated. 
 
 # Schematic and Connection Guide 
 
