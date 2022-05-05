@@ -31,21 +31,20 @@ It has two servos, two motors, a bluetooth module, and an ultrasonic sensor. We 
 <Insert an overall diagram of the system>
 
 # Parts List 
-(add links, pictures)
 
 Electronic: 
 
-* Mbed LPC1768
+* Mbed LPC1768: https://www.sparkfun.com/products/9564
 * Battery Power Supply (6V)
-* 9g Micro Servo
-* 9g Continuous Rotation Servo
-* 2 Small Geared DC Motors
-* Dual H Bridge 
-* Bluetooth Module (Adafruit BLE)
-* Ultrasonic Sensor
-* Push button 
-* Resistor: 1000 ohm
-* Lots of wires
+* 9g Micro Servo: https://www.adafruit.com/product/169
+* 9g Continuous Rotation Servo: https://www.adafruit.com/product/2442
+* 2 Small Geared DC Motors: https://www.sparkfun.com/products/13302
+* Dual H Bridge: https://www.sparkfun.com/products/14451
+* Bluetooth Module (Adafruit BLE): https://www.adafruit.com/product/2479
+* Ultrasonic Sensor: https://www.sparkfun.com/products/15569
+* Push button: https://www.sparkfun.com/products/97
+* Resistor, 1000 ohm: https://www.sparkfun.com/products/14492
+* Lots of wires: https://www.sparkfun.com/products/124
 
 ![Parts](https://cdn.discordapp.com/attachments/847123686753435722/971594960379981824/Screenshot_2022-05-04_at_10.10.04_PM.png)
 
