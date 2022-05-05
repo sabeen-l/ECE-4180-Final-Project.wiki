@@ -67,50 +67,36 @@ Due to the specific functionalities of the robot, custom mechanical parts needed
 # Schematic and Connection Guide 
 
 # Source Code 
-(add library links) 
-
-Libraries Used:
-* #include "mbed.h"
-* #include "rtos.h"
-* #include "Servo.h"
-* #include "ultrasonic.h"
-* #include "Motor.h"
+External mbed Libraries Used:
+* rtos: https://os.mbed.com/handbook/RTOS
+* Servo: https://os.mbed.com/cookbook/Servo
+* ultrasonic: https://os.mbed.com/users/ejteb/code/HC_SR04_Ultrasonic_Library/
+* Motor: https://os.mbed.com/cookbook/Motor
 
 The following code controls the robot's main input and output features. The code uses a bluetooth module as user input and an ultrasonic sensor to make decisions based on environmental input. 
 
 It's main features include: 
-
 * Motor control to allow the robot to move 
 * A feather toy that is controlled by a servo 
 * A food dispenser controlled by a continuous servo 
 
-The code has been designed so the robot has two main modes:
-
-* Bluetooth controlled manual mode: This allows the user to use buttons in the following user interface to do the 
-* Autonomous "Hands Off" Mode: 
-
-The complete source code can be found at this link: https://github.com/sabeen-l/ECE-4180-Final-Project/blob/main/main.cpp
+The code has been designed so the robot has two main modes: A **Bluetooth Controlled Manual Mode** and an **Autonomous "Hands Off" Mode**. 
 
 Bluetooth Robot Controls:
-
 - Robot Movement Control 
-
 -- Through the up, down, left, right arrows
-
 - Feather toy control
-
 -- Through the [1] and [2] buttons
-
 - Food dispenser control
-
  -- Through the [3] button
-
 - Activating Autonomous Control
-
  -- Through the [4] button
 
-
 ![Bluetooth Visual Control](https://cdn.discordapp.com/attachments/406633792426475533/971563218273185902/unknown.png)
+
+The autonomous mode has randomised feather toy play, periodic food dispensing and obstacle detection while moving through the ultrasonic sensor. 
+
+The complete source code can be found at this link: https://github.com/sabeen-l/ECE-4180-Final-Project/blob/main/main.cpp
 
 # Future Direction 
 (more details)
